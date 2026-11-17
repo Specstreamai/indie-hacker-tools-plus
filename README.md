@@ -266,6 +266,7 @@
 | --- | --- |
 | [Tavily](https://tavily.com/) | **AI 搜索专家**。专为 LLM 和 Agent 设计的搜索引擎，返回清洗后的、对模型友好的结构化数据。 |
 | [Exa (Metaphor)](https://exa.ai/) | **神经搜索**。基于神经网络的搜索引擎，擅长通过语义相似度寻找高质量网页链接。 |
+| [SpecStream](https://specstream.ai/) | **实时数据引擎**。连接全网搜索与提取，通过标准接口提供快速、准确的实时数据获取服务。 |
 | [Jina Reader](https://r.jina.ai/) | **网页转 Markdown**。将网页内容转化为精简的 Markdown 格式，极大提升 RAG 的检索效率。 |
 
 ### 现代 AI 编辑器与 Agent (Modern IDEs & Agents)
